@@ -17,12 +17,13 @@
 
 
 # greatets of two numbers
-from functools import reduce
+# from functools import reduce
 
-l = [32,43,5465,676,7878,767,766565]
-def greather(a,b):
-    if(a>b):
-        return a
-    return b
-result = reduce(greather, l)
-print(result)
+# l = [32,43,5465,676,7878,767,766565]
+# def greather(a,b):
+#     if(a>b):
+#         return a
+#     return b
+# result = reduce(greather, l)
+# print(result)
+print(3%2)

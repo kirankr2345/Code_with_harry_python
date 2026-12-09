@@ -13,21 +13,6 @@
 # n = input("Enter the number :")
 # a.add(int(n))
 
-# n = input("Enter the number :")
-# a.add(int(n))
-
-# n = input("Enter the number :")
-# a.add(int(n))
-
-# n = input("Enter the number :")
-# a.add(int(n))
-
-# n = input("Enter the number :")
-# a.add(int(n))
-
-# n = input("Enter the number :")
-# a.add(int(n))
-
 # print(a)
 
 
@@ -48,29 +33,19 @@
 # lang = input("Enter the language name:")
 # s.update({name:lang})
 
-# name = input("Enter the input :")
-# lang = input("Enter the language name:")
-# s.update({name:lang})
-
-# name = input("Enter the input: ")
-# lang = input("Enter the language name:")
-# s.update({name:lang})
-
-
-# name = input("Enter the input: ")
-# lang = input("Enter the language name:")
-# s.update({name:lang})
-
 # print(s)
 
 
-s = {32,434, "kiran", (43,54)}
-print(type(s))
+# s = {32,434, "kiran", (43,54)}
+# print(type(s))
 
 
 
 
-a = [{
-    "name":"kiran"
-}]
-print(type(a),a)
+# a = [{
+#     "name":"kiran"
+# }]
+# print(type(a),a)
+
+numbers = (23,54,35,54,45)
+print(type(numbers))
